@@ -1,0 +1,9 @@
+{
+  "imageId": "skills",
+  "objectId": "sha256-54957403ee6960789f9ea3c34a13988880db33616c18d8b399159223a52c2f44",
+  "kind": "chunk",
+  "content": "source: skills/power-coverage/SKILL.md\nlocator: lines 5-9\n\n# Power coverage: energy from sampled power\nUse these rules for non-safety-critical analytics on explicitly forward-held power readings. A reading alone does not measure an interval. Treat readings as a model; report the assumption and uncovered duration.\nFor a stated maximum gap, accept consecutive timestamps only if the duration is positive and no longer than the limit. Use the reading at the left boundary for the accepted interval. Do not extrapolate before the first or after the last sample. Reject ambiguous units, duplicate timestamps, non-finite readings and unordered input instead of silently repairing them.\nSource for the unit relation: NIST SP 330 section 2, https://www.nist.gov/pml/special-publication-330/sp-330-section-2; NIST SP 811 appendix B.8, https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8.",
+  "start": 0,
+  "end": 947,
+  "stateRoot": "sha256-9f42d733698bc4b08d9534d5dfb9980e40b4eaee13d1842f5dbc8f8a6717002d"
+}

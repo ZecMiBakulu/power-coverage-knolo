@@ -1,0 +1,130 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "a39864e47d71f019eff2f8972e0b2b966624fe1368291efc1d335a98ccf38e8b",
+    "stateRoot": "sha256-9f42d733698bc4b08d9534d5dfb9980e40b4eaee13d1842f5dbc8f8a6717002d"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_e184a2b06969484c94fedaa1",
+    "createdAt": "2026-12-30T03:57:36.688Z",
+    "imageId": "skills",
+    "byteSha256": "a39864e47d71f019eff2f8972e0b2b966624fe1368291efc1d335a98ccf38e8b",
+    "stateRoot": "sha256-9f42d733698bc4b08d9534d5dfb9980e40b4eaee13d1842f5dbc8f8a6717002d",
+    "query": "power coverage energy",
+    "match": "all",
+    "hitCount": 3,
+    "durationMs": 14,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-9f42d733698bc4b08d9534d5dfb9980e40b4eaee13d1842f5dbc8f8a6717002d",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 4,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "power",
+              "phrase": false
+            },
+            {
+              "text": "coverage",
+              "phrase": false
+            },
+            {
+              "text": "energy",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-518a0bfc64cb4b0f2381dcefd7e89762d291f9ab61ae6f296953cc44615a2fd8",
+      "hits": [
+        {
+          "objectId": "sha256-54957403ee6960789f9ea3c34a13988880db33616c18d8b399159223a52c2f44",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-77f532b9595e1216c9174fafe847cd9fc27f9bd729386747bfe286e46d4f9707",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-ee96393d0c3d98d62bbcf54282463a8b53ecea214ec2b9162285d085aa5314a3",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-a9bc5bb963dbbc39c199f5be629d6032c948ab13bfb0d0693cfe0a45ac2fae07"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-9f42d733698bc4b08d9534d5dfb9980e40b4eaee13d1842f5dbc8f8a6717002d",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-518a0bfc64cb4b0f2381dcefd7e89762d291f9ab61ae6f296953cc44615a2fd8",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-54957403ee6960789f9ea3c34a13988880db33616c18d8b399159223a52c2f44",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-77f532b9595e1216c9174fafe847cd9fc27f9bd729386747bfe286e46d4f9707",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-ee96393d0c3d98d62bbcf54282463a8b53ecea214ec2b9162285d085aa5314a3",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-a7d49137affbe69fbbe41b774e9c2571396f7622fbd29f33bb04a5e6e39621e7"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-54957403ee6960789f9ea3c34a13988880db33616c18d8b399159223a52c2f44",
+        "start": 0,
+        "end": 947
+      },
+      {
+        "objectId": "sha256-77f532b9595e1216c9174fafe847cd9fc27f9bd729386747bfe286e46d4f9707",
+        "start": 0,
+        "end": 212
+      },
+      {
+        "objectId": "sha256-ee96393d0c3d98d62bbcf54282463a8b53ecea214ec2b9162285d085aa5314a3",
+        "start": 0,
+        "end": 975
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+build/
+isolated-empty/
+__pycache__/
+mcp-tools.json
+pack/export-report.json

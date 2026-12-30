@@ -1,0 +1,9 @@
+{
+  "imageId": "skills",
+  "objectId": "sha256-ee96393d0c3d98d62bbcf54282463a8b53ecea214ec2b9162285d085aa5314a3",
+  "kind": "chunk",
+  "content": "source: skills/coverage-report/SKILL.md\nlocator: lines 5-8\n\n# Coverage and gaps\nFor a window bounded by the first and last timestamps, total duration is their difference. Declare a maximum acceptable interval length before inspection. If a pair exceeds this threshold, count its entire duration as uncovered, not as zero and not as known energy. Do not extend the preceding power through the gap. A known zero on an accepted interval contributes zero energy but contributes covered time.\nOutput covered seconds, uncovered seconds, coverage fraction, all excluded intervals, and estimated energy over accepted intervals. If any interval is excluded, the full-window total is unknown; do not present partial energy as the total or normalize it to 100 percent coverage without clearly stating a separately justified model. With fewer than two samples, the window has no duration and coverage is undefined. This is a conservative example policy, not a sensor or billing standard.",
+  "start": 0,
+  "end": 975,
+  "stateRoot": "sha256-9f42d733698bc4b08d9534d5dfb9980e40b4eaee13d1842f5dbc8f8a6717002d"
+}

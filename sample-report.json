@@ -1,0 +1,21 @@
+{
+  "assumption": "forward-held samples, positive import, negative export; no endpoint extrapolation",
+  "max_gap_s": 120,
+  "span_s": 720,
+  "covered_s": 360,
+  "uncovered_s": 360,
+  "coverage_fraction": "1/2",
+  "import_Wh": "46/3",
+  "export_Wh": "10/3",
+  "net_Wh": "12",
+  "throughput_Wh": "56/3",
+  "full_window_net_Wh": null,
+  "excluded_intervals": [
+    {
+      "start_s": 240,
+      "end_s": 600,
+      "duration_s": 360
+    }
+  ],
+  "status": "PARTIAL"
+}

@@ -1,0 +1,1 @@
+{"output":"./build","grokHome":"./isolated-empty","agentId":"box","sessionId":"power-coverage-demo","autoRebuild":false,"agents":["box"],"scopes":{"skills":{"roots":["./skills"]},"files":{"roots":[]},"memory":{"roots":[]},"transcripts":{"roots":[]}}}
